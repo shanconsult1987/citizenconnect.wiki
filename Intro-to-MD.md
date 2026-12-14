@@ -12,3 +12,11 @@ A simple Python-based citizen service request tracker.
 - Submit citizen service requests
 - Set request priority
 - View submitted requests
+
+[GitHub Documentation](https://docs.github.com/)
+
+[Python Documentation](https://docs.python.org/3/)
+
+[Visual Studio Code](https://code.visualstudio.com/)
+
+[GitHub Skills](https://skills.github.com/)

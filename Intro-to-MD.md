@@ -20,3 +20,9 @@ A simple Python-based citizen service request tracker.
 [Visual Studio Code](https://code.visualstudio.com/)
 
 [GitHub Skills](https://skills.github.com/)
+
+*This text is italic.*
+
+_This text is also italic._
+
+~~This feature is discontinued.~~
